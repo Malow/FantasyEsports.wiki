@@ -35,7 +35,7 @@ GET /league - Retrieves all leagues
 
 * Request: -
 
-* Response: Array of a League: String id, String name, String ownerDisplayName
+* Response: Array of League-objects: String id, String name, String ownerDisplayName
 
 
 POST /league _Requires session_ - Creates a new league
